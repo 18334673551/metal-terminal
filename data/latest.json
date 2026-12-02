@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "is_demo": true,
   "mode": "hybrid",
   "items": {
@@ -85,9 +85,9 @@
       "provider": "demo"
     },
     "nickel_price": {
-      "value": 16323.8219047619,
-      "change_pct": -2.53,
-      "updated": "2026-09-01",
+      "value": 15436.3190909091,
+      "change_pct": -5.28,
+      "updated": "2026-10-01",
       "unit": "USD/t",
       "is_demo": false,
       "source": "FRED / IMF Primary Commodity Prices",
@@ -139,18 +139,18 @@
       "provider": "demo"
     },
     "aluminum_price": {
-      "value": 3283.054285714286,
-      "change_pct": 1.01,
-      "updated": "2026-09-01",
+      "value": 3060.8809090909,
+      "change_pct": -6.61,
+      "updated": "2026-10-01",
       "unit": "USD/t",
       "is_demo": false,
       "source": "FRED / IMF Primary Commodity Prices",
       "provider": "fred"
     },
     "zinc_price": {
-      "value": 4020.549047619048,
-      "change_pct": 3.5,
-      "updated": "2026-09-01",
+      "value": 3817.5968181818,
+      "change_pct": -4.93,
+      "updated": "2026-10-01",
       "unit": "USD/t",
       "is_demo": false,
       "source": "FRED / IMF Primary Commodity Prices",
@@ -310,9 +310,9 @@
       "provider": "demo"
     },
     "us_real_yield_10y": {
-      "value": 2.79,
-      "change_pct": 2.2,
-      "updated": "2026-11-27",
+      "value": 2.88,
+      "change_pct": 3.6,
+      "updated": "2026-12-01",
       "unit": "%",
       "is_demo": false,
       "source": "FRED / Federal Reserve Board H.15",
@@ -580,9 +580,9 @@
       "provider": "demo"
     },
     "copper_price": {
-      "value": 14473.05590909091,
-      "change_pct": 0.99,
-      "updated": "2026-09-01",
+      "value": 14507.9736363636,
+      "change_pct": 0.24,
+      "updated": "2026-10-01",
       "unit": "USD/t",
       "is_demo": false,
       "source": "FRED / IMF Primary Commodity Prices",
