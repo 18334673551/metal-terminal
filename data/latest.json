@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "is_demo": true,
   "mode": "hybrid",
   "items": {
@@ -302,8 +302,8 @@
     },
     "us_real_yield_10y": {
       "value": 2.87,
-      "change_pct": 0.35,
-      "updated": "2026-12-24",
+      "change_pct": 0.0,
+      "updated": "2026-12-28",
       "unit": "%",
       "is_demo": false,
       "source": "FRED / Federal Reserve Board H.15",
